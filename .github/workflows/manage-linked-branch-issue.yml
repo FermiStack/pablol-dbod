@@ -1,0 +1,13 @@
+name: Manage linked issue branch
+
+on:
+  issues:
+    types: [opened, deleted]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  manage:
+    uses: FermiStack/.workflow/.github/workflows/manage-linked-branch-issue.yml@v1
